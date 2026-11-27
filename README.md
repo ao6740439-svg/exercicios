@@ -1,2 +1,1 @@
-# exercicios
-pastas
+estou aprendendo criar pasta

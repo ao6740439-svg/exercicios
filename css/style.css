@@ -1,0 +1,97 @@
+
+
+ 
+
+body {
+      background: linear-gradient(to right, hsl(0, 6%, 91%), hwb(0 5% 10%));
+      width: 100%;
+     margin: 0;
+     padding-bottom: 10px;
+     text-align: center;
+    }
+
+      header{
+             background: linear-gradient(to right, lab(50.27% 76.18 62.9), lab(98.15% 1 0.34));
+             width: 100%;
+             text-align: center;
+             border-radius: 20px;
+             padding: 5px;
+             position: sticky;
+             top: 0;
+         }   
+
+header h1 {
+           color: blue;
+           width: 100%;
+           padding: 5px;
+           font-size: 50px;
+           margin: 5px;
+    }  
+
+header h2 {
+          color: hwb(240 8% 25%);
+          width: 100%;
+          padding: 10px;
+          font-size: 20px;
+          margin: px;
+    }
+
+    nav {
+        text-align: center;
+        margin-top: 20px;
+   
+    }
+nav a:link {
+        background: linear-gradient(to right, rgb(239, 239, 240), rgb(158, 91, 91));
+          color: red;
+          text-decoration: none;
+          font-size: 30px;
+          margin: 10px;
+         font-weight: bold;
+          padding: 5px;
+          border-radius: 10px;
+          
+        }
+
+nav a:hover {
+            color: red;
+
+}  
+   .video-centralizado {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+        height: auto;
+        width: 250px;
+        margin-top: 20px;
+   }
+     article div { 
+                  color: hsl(261, 83%, 14%);
+                  margin: 2px;
+                  text-indent: 30px;
+                  font-size: 20px;
+                  text-align: left;
+        }   
+        strong {
+          color: red;
+          font-family: helvetica;
+
+        }
+
+  .rodape {
+           position: fixed;
+           bottom: 0;
+           left: 0;
+           width: 100%;
+           background: linear-gradient(to right, rgb(209, 36, 36), oklch(93.411% 0.0043 15.876));
+           color: #1504af;
+           text-align: center;
+         padding: 5px;
+         font-size: 20px;
+         border-radius: 20px;
+  }
+            
+           
+ 
+  
